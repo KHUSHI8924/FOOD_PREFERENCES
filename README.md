@@ -1,2 +1,2 @@
 # FOOD_PREFERENCES
-This project analyses food preferences of customers. 
+This project analyzes consumer preferences for food, juice, and desserts across demographic segments (age, gender, nationality). 
